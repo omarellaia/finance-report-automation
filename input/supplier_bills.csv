@@ -1,0 +1,31 @@
+bill_id,date,supplier,category,amount
+BILL-501,2026-09-05,Immobilière Agdal,Rent,8925.35
+BILL-502,2026-09-28,Payroll,Salaries,24273.7
+BILL-503,2026-09-05,CloudBooks SaaS,Software,461.18
+BILL-504,2026-09-05,Lydec,Utilities,1320.14
+BILL-505,2026-09-23,Ethiopia Imports,Green coffee,8072.69
+BILL-506,2026-09-06,PackMaroc,Packaging,833.54
+BILL-507,2026-09-18,Brazil Direct,Green coffee,6249.4
+BILL-508,2026-09-21,PackMaroc,Packaging,634.56
+BILL-509,2026-09-26,Brazil Direct,Green coffee,4436.33
+BILL-510,2026-09-24,Meta Ads,Marketing,1504.99
+BILL-511,2026-10-05,Immobilière Agdal,Rent,8837.96
+BILL-512,2026-10-28,Payroll,Salaries,23989.61
+BILL-513,2026-10-05,CloudBooks SaaS,Software,456.24
+BILL-514,2026-10-05,Lydec,Utilities,1338.19
+BILL-515,2026-10-09,Meta Ads,Marketing,590.47
+BILL-516,2026-10-15,PackMaroc,Packaging,1512.85
+BILL-517,2026-10-12,PackMaroc,Packaging,420.81
+BILL-518,2026-10-08,Ethiopia Imports,Green coffee,5820.48
+BILL-519,2026-10-07,PackMaroc,Packaging,1023.98
+BILL-520,2026-10-16,Ethiopia Imports,Green coffee,8455.2
+BILL-521,2026-11-05,Immobilière Agdal,Rent,8915.76
+BILL-522,2026-11-28,Payroll,Salaries,24206.11
+BILL-523,2026-11-05,CloudBooks SaaS,Software,459.04
+BILL-524,2026-11-05,Lydec,Utilities,1270.35
+BILL-525,2026-11-16,Brazil Direct,Green coffee,8334.07
+BILL-526,2026-11-26,Meta Ads,Marketing,1253.76
+BILL-527,2026-11-26,Ethiopia Imports,Green coffee,8676.99
+BILL-528,2026-11-15,Meta Ads,Marketing,902.08
+BILL-529,2026-11-24,Ethiopia Imports,Green coffee,3953.14
+BILL-530,2026-11-01,Brazil Direct,Green coffee,3906.9
